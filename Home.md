@@ -37,3 +37,4 @@
 ### Архитектура приложения:<a name="Архитектура_приложения"></a>
 <img src="https://github.com/Regedit188/RoflanGUI/blob/main/diagramm.png"> </img>
 ### Интерфейс приложения:<a name="Интерфейс_приложения"></a>
+<img src="https://github.com/Regedit188/RoflanGUI/blob/main/interface.png"> </img>
