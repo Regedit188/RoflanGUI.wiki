@@ -54,4 +54,4 @@
 - Архитектура x86_64. При этом в дистрибутиве должны быть установлены зависимости Qt(пакет qt5-default в ubuntu, например) и версия glibc >= 2.29
 
 ## Исполняемые файлы:<a name="Файлы"></a>
-- Исполняемые файлы лежать в папках releaseForWin и releaseForLinux
+- Исполняемые файлы лежать в папках CowboysVsAliensWinRelease и CowboysVsAliensLinuxRelease
