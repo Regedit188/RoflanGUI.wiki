@@ -51,7 +51,7 @@
 ### Windows
 - Для запуска на windows достаточно запустит исполняемый файл
 ### Linux
-- Архитектура x86_64. При этом в дистрибутиве должны быть установлены зависимости Qt(пакет qt5-default в ubuntu, например) и версия glibc >= 2.29
+- Архитектура x86_64 и версия glibc >= 2.29. При этом в дистрибутиве должны быть установлены зависимости Qt(пакет qt5-default в ubuntu - sudo apt-get update, sudo apt-get install qt5-default).
 
 ## Исполняемые файлы:<a name="Файлы"></a>
 - Исполняемые файлы лежать в папках CowboysVsAliensWinRelease и CowboysVsAliensLinuxRelease
