@@ -56,3 +56,6 @@
 
 ## Исполняемые файлы:<a name="Файлы"></a>
 - Исполняемые файлы лежать в папках CowboysVsAliensWinRelease и CowboysVsAliensLinuxRelease
+- Linux - https://drive.google.com/drive/folders/1-4wPExBfDmJksboTq3xsEV7N2rqVfySZ?usp=sharing
+- Windows - https://drive.google.com/drive/folders/1QBbV2zMhcKglQ220e20cmuFq853wpE2a?usp=sharing
+
